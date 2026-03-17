@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-google-genai
+chromadb
+beautifulsoup4
+python-dotenv
+requests
+lxml
+langchain-community
+langchain-core
+langchain-chroma
